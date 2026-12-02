@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "code-archive",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "Ported public/smashdown.html, public/favicon.svg, and index iframe route into TanStack Start"
+  },
+  {
+    "capability": "schema",
+    "source": "code-archive",
+    "outcome": "none",
+    "status": "verified",
+    "next_action": "No database schema detected"
+  },
+  {
+    "capability": "records",
+    "source": "code-archive",
+    "outcome": "none",
+    "status": "verified",
+    "next_action": "No application records detected"
+  },
+  {
+    "capability": "auth_identities",
+    "source": "code-archive",
+    "outcome": "none",
+    "status": "verified",
+    "next_action": "No authentication detected"
+  },
+  {
+    "capability": "authorization",
+    "source": "code-archive",
+    "outcome": "none",
+    "status": "verified",
+    "next_action": "No authorization rules detected"
+  },
+  {
+    "capability": "uploaded_file_bytes",
+    "source": "code-archive",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "Copied public/smashdown.html and public/favicon.svg into public/"
+  },
+  {
+    "capability": "external_providers",
+    "source": "code-archive",
+    "outcome": "none",
+    "status": "verified",
+    "next_action": "No external providers detected"
+  },
+  {
+    "capability": "public_endpoints",
+    "source": "code-archive",
+    "outcome": "none",
+    "status": "verified",
+    "next_action": "No API endpoints detected"
+  },
+  {
+    "capability": "callbacks",
+    "source": "code-archive",
+    "outcome": "none",
+    "status": "verified",
+    "next_action": "No callbacks detected"
+  },
+  {
+    "capability": "webhooks",
+    "source": "code-archive",
+    "outcome": "none",
+    "status": "verified",
+    "next_action": "No webhooks detected"
+  },
+  {
+    "capability": "schedules",
+    "source": "code-archive",
+    "outcome": "none",
+    "status": "verified",
+    "next_action": "No schedules detected"
+  },
+  {
+    "capability": "secrets",
+    "source": "code-archive",
+    "outcome": "none",
+    "status": "verified",
+    "next_action": "No secrets or environment variables required"
+  },
+  {
+    "capability": "cutover",
+    "source": "code-archive",
+    "outcome": "none",
+    "status": "verified",
+    "next_action": "No external cutover required"
+  },
+  {
+    "capability": "verification",
+    "source": "code-archive",
+    "outcome": "migrate",
+    "status": "verified",
+    "next_action": "Verified build OK, live iframe load, game canvas render, and zero console/page errors"
+  }
+]
